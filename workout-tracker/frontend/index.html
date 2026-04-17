@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workout Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="header-card">
+        <h1>Workout Tracker</h1>
+        <p>Track your sessions and keep your progress consistent.</p>
+      </section>
+
+      <section class="panel">
+        <h2 id="formTitle">Add Workout</h2>
+        <form id="workoutForm" class="workout-form">
+          <div class="grid">
+            <label>
+              Exercise Name
+              <input type="text" id="exerciseName" name="exerciseName" required />
+            </label>
+            <label>
+              Sets
+              <input type="number" id="sets" name="sets" min="1" required />
+            </label>
+            <label>
+              Reps
+              <input type="number" id="reps" name="reps" min="1" required />
+            </label>
+            <label>
+              Weight (kg)
+              <input type="number" id="weight" name="weight" min="0" required />
+            </label>
+            <label>
+              Date
+              <input type="date" id="date" name="date" required />
+            </label>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn primary" id="submitBtn">Add Workout</button>
+            <button type="button" class="btn secondary hidden" id="cancelEditBtn">
+              Cancel Edit
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="list-header">
+          <h2>Your Workouts</h2>
+          <button class="btn secondary" id="refreshBtn">Refresh</button>
+        </div>
+        <div id="toast" class="toast hidden"></div>
+        <div id="workoutList" class="workout-list"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
